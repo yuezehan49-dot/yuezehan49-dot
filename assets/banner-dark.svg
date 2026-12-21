@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+  <title id="t">岳泽涵 Zehan Yue · AI 产品经理</title>
+  <desc id="d">暮屿灯塔在海面上缓慢扫光，海面光环涟漪错峰扩散</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="1" stop-color="#0B172B"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFB37E" stop-opacity=".85"/>
+      <stop offset=".35" stop-color="#FFB37E" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FFB37E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB37E" stop-opacity=".34"/>
+      <stop offset=".55" stop-color="#FFB37E" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FFB37E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1426" stop-opacity=".0"/>
+      <stop offset="1" stop-color="#0A1426" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8FA8C8" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#8FA8C8" stop-opacity=".38"/>
+      <stop offset=".78" stop-color="#FFD6B3" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8FA8C8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#070D19" stop-opacity="1"/>
+      <stop offset="1" stop-color="#070D19" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sceneClip"><rect x="600" y="0" width="600" height="360"/></clipPath>
+    <clipPath id="seaClip"><rect x="600" y="236" width="600" height="124"/></clipPath>
+  </defs>
+
+  <style>
+    .ring { transform-box: fill-box; transform-origin: center; animation: ripple 6.6s cubic-bezier(.22,.61,.36,1) infinite; opacity: 0; }
+    .r1 { animation-delay: -1.2s; }
+    .r2 { animation-delay: 1s; }
+    .r3 { animation-delay: 3.2s; }
+    @keyframes ripple {
+      0%   { transform: scale(.18); opacity: 0; }
+      12%  { opacity: .85; }
+      70%  { opacity: .28; }
+      100% { transform: scale(1); opacity: 0; }
+    }
+    .beam { transform-box: view-box; transform-origin: 936px 118px; animation: sweep 14s ease-in-out infinite alternate; }
+    @keyframes sweep {
+      0%   { transform: rotate(-16deg); opacity: .75; }
+      50%  { opacity: 1; }
+      100% { transform: rotate(18deg); opacity: .8; }
+    }
+    .lamp { animation: breathe 5s ease-in-out infinite alternate; }
+    @keyframes breathe { from { opacity: .8; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ring, .beam, .lamp { animation: none; }
+      .ring { opacity: 0; }
+      .r1 { transform: scale(.42); opacity: .7; }
+      .r2 { transform: scale(.7); opacity: .42; }
+      .r3 { transform: scale(.98); opacity: .2; }
+      .beam { transform: rotate(4deg); opacity: .9; }
+      .lamp { opacity: 1; }
+    }
+  </style>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+
+  <!-- 右侧场景：暮屿灯塔 + 海面光环涟漪 -->
+  <g clip-path="url(#sceneClip)">
+    <circle cx="742" cy="48" r="1.3" fill="#E6EDF7" opacity="0.55"/><circle cx="812" cy="84" r="1" fill="#E6EDF7" opacity="0.4"/><circle cx="905" cy="36" r="1.1" fill="#E6EDF7" opacity="0.5"/><circle cx="1012" cy="62" r="1.4" fill="#E6EDF7" opacity="0.6"/><circle cx="1168" cy="44" r="1.1" fill="#E6EDF7" opacity="0.45"/><circle cx="700" cy="122" r="0.9" fill="#E6EDF7" opacity="0.35"/><circle cx="858" cy="140" r="1" fill="#E6EDF7" opacity="0.38"/><circle cx="1078" cy="118" r="1" fill="#E6EDF7" opacity="0.42"/><circle cx="1152" cy="150" r="1.2" fill="#E6EDF7" opacity="0.5"/><circle cx="968" cy="150" r="0.8" fill="#E6EDF7" opacity="0.3"/><circle cx="776" cy="176" r="0.9" fill="#E6EDF7" opacity="0.32"/><circle cx="1120" cy="96" r="0.8" fill="#E6EDF7" opacity="0.35"/><circle cx="640" cy="62" r="1" fill="#E6EDF7" opacity="0.3"/><circle cx="1090" cy="182" r="0.8" fill="#E6EDF7" opacity="0.3"/>
+    <!-- 海面 -->
+    <rect x="600" y="236" width="600" height="124" fill="url(#sea)"/>
+    <rect x="600" y="235.5" width="600" height="1" fill="url(#horizon)"/>
+
+    <!-- 海面光环涟漪（3 层错峰） -->
+    <g clip-path="url(#seaClip)" fill="none">
+      <ellipse class="ring r1" cx="936" cy="276" rx="230" ry="46" stroke="#FFB37E" stroke-width="1.6"/>
+      <ellipse class="ring r2" cx="936" cy="276" rx="230" ry="46" stroke="#FFD6B3" stroke-width="1.3"/>
+      <ellipse class="ring r3" cx="936" cy="276" rx="230" ry="46" stroke="#FFB37E" stroke-width="1.1"/>
+      <!-- 静态基底波纹，保证静止帧也有海面层次 -->
+      <ellipse cx="936" cy="276" rx="70" ry="13" stroke="#FFB37E" stroke-width="1" opacity=".28"/>
+    </g>
+
+    <!-- 光束 -->
+    <g class="beam">
+      <path d="M936 118 L1240 40 L1240 196 Z" fill="url(#beam)"/>
+      <path d="M936 118 L640 56 L640 180 Z" fill="url(#beam)" opacity=".55"/>
+    </g>
+
+    <!-- 礁石 -->
+    <path d="M884 262 Q900 244 936 242 Q974 244 990 262 Q968 270 936 270 Q904 270 884 262 Z" fill="#0D1A2E"/>
+    <path d="M884 262 Q904 270 936 270 Q968 270 990 262" fill="none" stroke="#8FA8C8" stroke-width=".8" opacity=".35"/>
+
+    <!-- 灯塔 -->
+    <path d="M918 250 L925 140 L947 140 L954 250 Z" fill="#16263F" stroke="#8FA8C8" stroke-width=".8" stroke-opacity=".45"/>
+    <path d="M921.6 206 L950.4 206 L951.3 220 L920.7 220 Z" fill="#FFB37E" opacity=".55"/>
+    <path d="M923.4 166 L948.6 166 L949.2 176 L922.8 176 Z" fill="#FFB37E" opacity=".55"/>
+    <rect x="919" y="134" width="34" height="6" rx="1.5" fill="#16263F" stroke="#8FA8C8" stroke-width=".8" stroke-opacity=".5"/>
+    <rect x="926" y="112" width="20" height="22" rx="1.5" fill="#0E1B30" stroke="#8FA8C8" stroke-width=".8" stroke-opacity=".6"/>
+    <path d="M922 112 L936 100 L950 112 Z" fill="#16263F" stroke="#8FA8C8" stroke-width=".8" stroke-opacity=".5"/>
+    <circle class="lamp" cx="936" cy="123" r="40" fill="url(#lampGlow)"/>
+    <circle cx="936" cy="123" r="5" fill="#FFE2C4"/>
+    <!-- 灯塔在海面的倒影 -->
+    <rect x="933" y="272" width="6" height="54" rx="3" fill="#FFB37E" opacity=".16"/>
+
+    <!-- 左侧渐隐，避免场景压到文字 -->
+    <rect x="600" y="0" width="120" height="360" fill="url(#fadeL)"/>
+  </g>
+
+  <!-- 左侧杂志编辑排版 -->
+  <g font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',Georgia,serif">
+    <text x="80" y="84" font-family="'Helvetica Neue',Helvetica,Arial,'Noto Sans CJK SC',sans-serif" font-size="14" font-weight="500" letter-spacing="3.08" fill="#FFB37E">AI PRODUCT MANAGER · BUILDER</text>
+    <text x="78" y="172" font-size="66" font-weight="600" letter-spacing="4" fill="#F6F1E8">岳泽涵</text>
+    <text x="300" y="168" font-size="34" font-weight="300" fill="#FFB37E" opacity=".9">/</text>
+    <text x="334" y="170" font-size="44" font-weight="400" font-style="italic" letter-spacing="1" fill="#E8DCCB">Zehan Yue</text>
+    <text x="80" y="226" font-size="22" letter-spacing="1.2" fill="#C9D4E3">AI 产品经理 · 把想法做成能玩、能用的 Demo</text>
+    <rect x="80" y="262" width="36" height="1.5" fill="#FFB37E" opacity=".85"/>
+    <text x="130" y="270" font-size="19" letter-spacing="1.6" fill="#FFD6B3">定义问题的人，不等排期，直接拿出跑得通的答案。</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="359" fill="none" stroke="#04070E" stroke-opacity=".6"/>
+</svg>
