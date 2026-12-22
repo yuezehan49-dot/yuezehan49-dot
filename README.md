@@ -4,16 +4,6 @@
   <img alt="岳泽涵 Zehan Yue · AI 产品经理" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-<p align="center">
-  <a href="mailto:2833089100@qq.com">Email: 2833089100@qq.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/yuezehan49-dot/personal-website">暮屿个人网站（即将上线 Pages）</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/yuezehan49-dot">GitHub</a>
-  <!-- 微信二维码：拿到图片后在此加入，例如 &nbsp;·&nbsp; <a href="./assets/wechat-qr.png">微信</a> -->
-  <!-- 小红书：拿到主页链接后在此加入，例如 &nbsp;·&nbsp; <a href="小红书主页链接">小红书</a> -->
-</p>
-
 ---
 
 ### 关于我
