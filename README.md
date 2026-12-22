@@ -1,7 +1,6 @@
-<a href="https://yuezehan49-dot.github.io/personal-website/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/muyu-dark.svg">
-  <img src="./assets/muyu-light.svg" width="100%" alt="岳泽涵 Zehan Yue · AI 产品经理，点击前往暮屿">
-</picture></a>
+<p align="center">
+  <a href="https://yuezehan49-dot.github.io/personal-website/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/muyu-dark.svg"><img src="./assets/muyu-light.svg" width="100%" alt="岳泽涵 Zehan Yue · AI 产品经理，点击前往暮屿"></picture></a>
+</p>
 
 你好，我是**岳泽涵**，一个喜欢做游戏的 AI 产品经理。
 
