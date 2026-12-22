@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">岳泽涵 Zehan Yue · AI 产品经理</title>
+  <desc id="desc">暮屿的灯塔、远帆和落日</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="260" rx="14"/></clipPath>
+    <linearGradient id="fade"><stop stop-color="#faf8f3" offset=".435"/><stop stop-color="#faf8f3" offset=".6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#dae7e5"/><stop offset="1" stop-color="#faf8f3"/></linearGradient>
+    <linearGradient id="disk" x2="0" y2="1"><stop stop-color="#fb883d"/><stop offset="1" stop-color="#ffbe73"/></linearGradient>
+    <radialGradient id="air"><stop stop-color="#fb883d" stop-opacity=".29"/><stop offset="1" stop-color="#fb883d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam"><stop stop-color="#fff8e5" stop-opacity="0"/><stop offset="1" stop-color="#fff8e5" stop-opacity=".7"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="#faf8f3"/>
+    <circle cx="706" cy="134" r="214" fill="url(#air)"/>
+    <circle cx="699" cy="137" r="54" fill="url(#disk)"/>
+    <g fill="#faf8f3" opacity=".8">
+      <path d="M526 134h59l19-4 41-1 15 3 31 2-52 2h-94zM712 112l30-2 15-3 42 3 6 2zM626 153h99l-32 2h-50z"/>
+    </g>
+    <path d="M400 144l91-22 49 24 18-2 29 13 28-2 39 17 19-2 23 9 48-14 11 3 51-25 43 12 61-16 38-14 52 4v64H400z" fill="#c0d1cc"/>
+    <path d="M430 150l88 3 20 8 17-1 38 13 30 2 46 12h79l70-22 30 5 61-6 39-13 36-4 16-6v54H430z" fill="#9bb5b6"/>
+    <path d="M392 186H1000v74H392z" fill="url(#water)"/>
+    <path d="M436 186h564" stroke="#4f7b80" stroke-width="1.4"/>
+    <g stroke="#4f7b80" stroke-opacity=".65" stroke-linecap="round" stroke-width="1.3"><path d="M433 191h38" opacity=".3"/><path d="M849 260h45" opacity=".4"/><path d="M722 234h18" opacity=".4"/><path d="M762 239h26" opacity=".8"/><path d="M696 258h17" opacity=".7"/><path d="M886 218h47" opacity=".5"/><path d="M655 209h9" opacity=".3"/><path d="M672 263h30" opacity=".4"/><path d="M936 257h43" opacity=".4"/><path d="M888 253h43" opacity=".6"/><path d="M436 235h24" opacity=".3"/><path d="M738 208h32" opacity=".2"/><path d="M691 229h25" opacity=".7"/><path d="M824 190h14" opacity=".7"/><path d="M499 213h16" opacity=".3"/><path d="M471 236h34" opacity=".2"/><path d="M805 262h45" opacity=".7"/><path d="M944 227h39" opacity=".5"/><path d="M747 217h53" opacity=".5"/><path d="M539 232h12" opacity=".4"/><path d="M883 224h54" opacity=".7"/><path d="M968 191h45" opacity=".2"/><path d="M930 192h32" opacity=".7"/><path d="M492 251h23" opacity=".4"/><path d="M681 206h35" opacity=".4"/><path d="M929 223h10" opacity=".7"/><path d="M768 225h25" opacity=".4"/><path d="M517 199h45" opacity=".7"/><path d="M548 232h47" opacity=".4"/><path d="M491 219h25" opacity=".6"/><path d="M915 257h43" opacity=".8"/><path d="M862 202h26" opacity=".3"/><path d="M665 241h37" opacity=".6"/><path d="M855 191h47" opacity=".4"/><path d="M683 192h24" opacity=".3"/><path d="M500 249h35" opacity=".3"/><path d="M898 234h35" opacity=".7"/><path d="M595 235h29" opacity=".3"/><path d="M797 200h12" opacity=".8"/><path d="M896 224h7" opacity=".5"/><path d="M552 233h41" opacity=".2"/><path d="M502 213h8" opacity=".6"/><path d="M904 262h51" opacity=".4"/><path d="M510 242h47" opacity=".6"/><path d="M730 257h34" opacity=".4"/><path d="M853 228h7" opacity=".7"/><path d="M756 192h34" opacity=".3"/><path d="M882 196h19" opacity=".8"/><path d="M835 205h41" opacity=".2"/><path d="M889 250h19" opacity=".8"/><path d="M970 209h44" opacity=".5"/><path d="M817 235h50" opacity=".3"/><path d="M986 257h43" opacity=".2"/><path d="M691 202h14" opacity=".6"/><path d="M997 215h14" opacity=".7"/><path d="M659 246h20" opacity=".4"/><path d="M472 243h34" opacity=".3"/><path d="M483 195h22" opacity=".4"/><path d="M738 258h7" opacity=".4"/><path d="M489 259h17" opacity=".3"/><path d="M580 217h23" opacity=".5"/><path d="M809 197h44" opacity=".5"/><path d="M577 241h12" opacity=".3"/><path d="M496 231h11" opacity=".7"/><path d="M608 250h31" opacity=".8"/><path d="M973 190h42" opacity=".5"/><path d="M873 192h39" opacity=".6"/><path d="M631 233h55" opacity=".7"/><path d="M923 232h42" opacity=".4"/><path d="M1004 245h7" opacity=".7"/><path d="M827 251h12" opacity=".7"/><path d="M580 245h18" opacity=".8"/><path d="M924 219h51" opacity=".6"/><path d="M992 230h37" opacity=".5"/><path d="M474 213h40" opacity=".5"/><path d="M868 262h7" opacity=".8"/><path d="M528 201h54" opacity=".2"/><path d="M811 225h25" opacity=".2"/><path d="M450 233h42" opacity=".5"/><path d="M953 233h46" opacity=".7"/><path d="M507 246h29" opacity=".4"/><path d="M990 239h55" opacity=".6"/><path d="M454 200h53" opacity=".8"/><path d="M805 202h27" opacity=".4"/><path d="M491 237h45" opacity=".6"/><path d="M788 244h55" opacity=".7"/><path d="M958 200h37" opacity=".8"/><path d="M842 232h45" opacity=".2"/><path d="M927 191h36" opacity=".6"/><path d="M544 212h53" opacity=".3"/><path d="M512 245h46" opacity=".4"/><path d="M478 218h51" opacity=".5"/><path d="M968 251h15" opacity=".4"/><path d="M485 230h22" opacity=".5"/><path d="M815 234h14" opacity=".6"/><path d="M936 235h13" opacity=".3"/><path d="M988 195h26" opacity=".2"/><path d="M970 243h32" opacity=".4"/><path d="M745 233h44" opacity=".3"/><path d="M881 230h46" opacity=".3"/><path d="M909 215h26" opacity=".2"/><path d="M549 216h45" opacity=".4"/><path d="M554 252h22" opacity=".2"/><path d="M870 244h25" opacity=".7"/><path d="M852 207h38" opacity=".5"/><path d="M836 258h42" opacity=".5"/><path d="M472 243h44" opacity=".4"/><path d="M780 192h54" opacity=".3"/><path d="M678 242h12" opacity=".4"/><path d="M953 217h43" opacity=".7"/></g>
+    <g stroke="#fb883d" stroke-linecap="round" stroke-width="2.8"><path d="M689 222h20" opacity=".7"/><path d="M710 240h14" opacity=".5"/><path d="M659 200h20" opacity=".7"/><path d="M699 221h23" opacity=".6"/><path d="M684 191h8" opacity=".7"/><path d="M652 215h17" opacity=".9"/><path d="M675 218h9" opacity=".4"/><path d="M665 230h21" opacity=".5"/><path d="M683 201h18" opacity=".6"/><path d="M695 226h10" opacity=".8"/><path d="M649 211h18" opacity=".5"/><path d="M651 199h18" opacity=".8"/><path d="M666 193h20" opacity=".4"/><path d="M691 197h34" opacity=".5"/><path d="M706 233h11" opacity=".8"/><path d="M699 206h18" opacity=".7"/><path d="M709 233h29" opacity=".4"/><path d="M712 201h16" opacity=".5"/><path d="M683 249h17" opacity=".7"/><path d="M714 203h25" opacity=".6"/><path d="M705 211h28" opacity=".6"/><path d="M657 208h17" opacity=".7"/><path d="M710 228h21" opacity=".4"/><path d="M681 248h10" opacity=".9"/><path d="M691 196h8" opacity=".5"/><path d="M711 217h12" opacity=".7"/><path d="M674 199h7" opacity=".8"/><path d="M704 211h36" opacity=".7"/><path d="M691 240h4" opacity=".8"/><path d="M675 205h30" opacity=".6"/><path d="M705 245h22" opacity=".8"/><path d="M671 211h14" opacity=".6"/><path d="M706 242h10" opacity=".7"/><path d="M659 196h15" opacity=".6"/><path d="M678 232h14" opacity=".8"/><path d="M701 246h27" opacity=".8"/><path d="M704 233h28" opacity=".6"/><path d="M712 197h4" opacity=".5"/><path d="M675 252h13" opacity=".6"/><path d="M670 236h14" opacity=".7"/></g>
+    <rect width="640" height="260" fill="url(#fade)" transform="scale(1.56 1)"/>
+    <g fill="none" stroke="#494c4b" stroke-width="2.8" stroke-linecap="round">
+      <path d="M566 78q9-2 15 6 3-10 13-13M605 55q6-1 10 4 3-7 10-8M605 97q5-1 8 4 3-5 8-6"/>
+    </g>
+    <path d="M572 211h44l-8 7h-29z" fill="#203a47"/>
+    <path d="M596 170v38h-21z" fill="#fefcf3"/>
+    <path d="M599 179v29h14z" fill="#ce590d"/>
+    <path d="M596 169v43" stroke="#203a47" stroke-width="2"/>
+    <path d="M586 222h21m-29 5h18" stroke="#4f7b80" stroke-width="2"/>
+    <path d="M813 69L524 35v76l289-38z" fill="url(#beam)" opacity=".44"/>
+    <g fill="#203a47">
+      <path d="M739 205l18-8 16 1 14-13 20-4 11-14 21 3 18-7 23 9 11-5 13 2 14-14 28 2 27-13 27-7v72z"/>
+      <path transform="translate(894 176) scale(0.75)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(907 172) scale(1.3125)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(921 172) scale(0.96875)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(932 157) scale(1.5625)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(947 162) scale(1.125)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(962 152) scale(2.1875)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(975 157) scale(1.53125)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(990 150) scale(2)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/><path transform="translate(1000 158) scale(1.0625)" d="M-1 2v-7h-7l5-8h-3l5-9h-2l4-10 3 10H2l5 9H4l5 8H1v7z"/>
+    </g>
+    <path d="M792 185l12-98h27l12 98z" fill="#f7ede0" stroke="#203a47" stroke-width="3"/>
+    <path d="M822 89h9l12 96h-20z" fill="#a0b2b1"/>
+    <path d="M802 107h31l2.5 18h-36zM797 144h40.5l2 17h-45z" fill="#ed6d30"/>
+    <path d="M822 107h11l2.5 18H822zM822 144h15.5l2 17H822z" fill="#ad4425"/>
+    <g fill="#203a47">
+      <path d="M799 82h37v9h-37zM804 60h27v22h-27zM799 60l18-15 19 15zM816 39h3v10h-3z"/>
+      <path d="M812 185v-12a5 5 0 0 1 10 0v12zM814 133h5v8h-5zM814 96h5v7h-5z"/>
+      <path d="M796 83v-8h43v8m-37-8v9m31-9v9" stroke="#203a47" fill="none" stroke-width="2"/>
+    </g>
+    <path d="M809 63h7v13h-7zM819 63h7v13h-7z" fill="#ffbc60"/>
+    <circle cx="817" cy="69" r="27" fill="url(#air)"/>
+    <path d="M849 177v-19l15-11 17 11v19z" fill="#f5e5cb"/>
+    <path d="M845 159l19-16 20 16h-6l-14-10-13 10z" fill="#d65822"/>
+    <path d="M861 176v-13h8v13zM704 221l17-6 14 2 18-11 25-5 7-10 18-8 22 1 22-15 24 4 33 13 24-11 46 14 26-25v96h-68l-46-24-41-6-34-12-29 4z" fill="#203a47"/>
+    <path d="M741 213l36-9 11-11 23-8-14 10-3 8-20 2zm67-7 35-31 20 2-15 4-7 11-17 2zm54 6 37-19 23-4-26 11zM902 227l42-17 26 5 30-16v61h-34z" fill="#375767"/>
+    <path d="M749 210l26-8 9-11 19-8 22 1 23-15 21 3" fill="none" stroke="#fb883d" stroke-width="3"/>
+    <path d="M748 234l11-6 11 1 10 5zM830 246l20-8 8 2 11 6z" fill="#203a47"/>
+  </g>
+  <rect x=".75" y=".75" width="998.5" height="258.5" rx="14" fill="none" stroke="#dedbd4" stroke-width="1.5"/>
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <text x="47" y="128" font-size="78" fill="#22282c" font-weight="700" letter-spacing="3">岳泽涵</text>
+    <text x="314" y="125" font-family="Georgia,'Times New Roman',serif" font-size="43" font-style="italic" fill="#ce590d">Zehan Yue</text>
+    <path d="M53 185h36" stroke="#ce590d" stroke-width="5"/>
+    <text x="104" y="195" font-size="33" fill="#494c4b" font-weight="500" letter-spacing="2">AI 产品经理</text>
+  </g>
+</svg>

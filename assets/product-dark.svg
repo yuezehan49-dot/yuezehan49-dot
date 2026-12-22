@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="102" viewBox="0 0 320 102" role="img" aria-label="AI 产品">
+  <rect x="1" y="1" width="318" height="100" rx="13" stroke="#3e4650" stroke-width="2" fill="#1a222d"/>
+  <text x="21" y="66" font-family="Helvetica,Arial,sans-serif" font-size="43" font-weight="600" fill="#ffac69">01</text>
+  <text x="89" y="64" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="37" fill="#f3f1ee">AI 产品</text>
+  <path d="M262 51h32m-13-13 13 13-13 13" stroke="#b3b8bc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
