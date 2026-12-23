@@ -64,4 +64,3 @@
 
 ---
 
-<p align="center"><sub><a href="https://github.com/yuezehan49-dot/personal-website">暮屿</a> · 正在写网文《敛岁》，也喜欢做纯音乐。</sub></p>
