@@ -66,6 +66,10 @@
   </style>
 
   <rect width="1200" height="360" fill="url(#bg)"/>
+  <defs><radialGradient id="atmosphere" cx="76%" cy="35%" r="54%"><stop offset="0" stop-color="#A9BFCE" stop-opacity=".16"/><stop offset="1" stop-color="#F1ECE2" stop-opacity="0"/></radialGradient><pattern id="grain" width="79" height="67" patternUnits="userSpaceOnUse" fill="#607E91"><circle cx="7" cy="10" r=".7"/><circle cx="38" cy="30" r=".5"/><circle cx="65" cy="58" r=".8"/><circle cx="24" cy="54" r=".4"/></pattern></defs>
+  <rect x="600" width="600" height="360" fill="url(#atmosphere)"/>
+  <rect x="600" width="600" height="360" fill="url(#grain)" opacity=".14"/>
+  <g class="lamp" fill="#69879B" fill-opacity=".35" stroke="#69879B" stroke-opacity=".18" stroke-width=".7"><path d="M625 145 L675 109 L724 133 L768 91 M1020 72 L1062 103 L1109 84 L1166 126 M1038 167 L1080 147 L1135 176 L1182 154" fill="none"/><circle cx="675" cy="109" r="1.5"/><circle cx="724" cy="133" r="1.2"/><circle cx="768" cy="91" r="1.3"/><circle cx="1062" cy="103" r="1.5"/><circle cx="1109" cy="84" r="1.2"/><circle cx="1080" cy="147" r="1.2"/><circle cx="1135" cy="176" r="1.4"/></g>
 
   <!-- 右侧场景：暮屿灯塔 + 海面光环涟漪 -->
   <g clip-path="url(#sceneClip)">
@@ -74,6 +78,7 @@
     <!-- 海面 -->
     <rect x="600" y="236" width="600" height="124" fill="url(#sea)"/>
     <rect x="600" y="235.5" width="600" height="1" fill="url(#horizon)"/>
+    <g class="lamp" fill="none" stroke="#7895A8" stroke-opacity=".22" stroke-width=".8"><path d="M663 254h26 M738 276h20 M803 318h34 M1034 252h24 M1092 287h38 M1138 323h21 M852 343h24"/></g>
 
     <!-- 海面光环涟漪（3 层错峰） -->
     <g clip-path="url(#seaClip)" fill="none">
