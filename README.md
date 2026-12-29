@@ -20,10 +20,13 @@
 **02 | [余烬宿舍 · Ember Dorm](https://github.com/yuezehan49-dot/ember-dorm)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/ember-dorm/)**<br>
 原创像素风校园末日生存游戏：设计角色、武器、回合战斗、探索与饱食度系统，并配合自动化规则测试。
 
-**03 | [互欧巴 · huouba](https://github.com/shangjing123/huouba)** · **[在线试玩 ↗](https://shangjing123.github.io/huouba/play/)**<br>
-摄像头体感对战的开源共创项目：负责打击效果、音效与动作特效的设计和打磨。
+**03 | [冷锋 1402 · Cold Front](https://github.com/yuezehan49-dot/cold-front-1402)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/cold-front-1402/)**<br>
+Three.js 双幕生存游戏：探索末日环境，体验“第七夜的回声”与“北岸来信”；支持单文件离线试玩。
 
-**04 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
+**04 | [卧底派对 · Undercover Party](https://github.com/yuezehan49-dot/undercover-party)**<br>
+单人也能开桌的网页“谁是卧底”：AI 主持与陪玩，通过发言、投票和侦探复盘展开游戏。
+
+**05 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
 把任务变更与消息原文放在一起，逐项核对确认后再更新任务表；支持 CSV / JSON 导入导出。
 
 
