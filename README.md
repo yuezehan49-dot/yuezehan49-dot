@@ -23,6 +23,10 @@
 **03 | [互欧巴 · huouba](https://github.com/shangjing123/huouba)** · **[在线试玩 ↗](https://shangjing123.github.io/huouba/play/)**<br>
 摄像头体感对战的开源共创项目：负责打击效果、音效与动作特效的设计和打磨。
 
+**04 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
+把任务变更与消息原文放在一起，逐项核对确认后再更新任务表；支持 CSV / JSON 导入导出。
+
+
 ---
 
 ### 公众号写作
