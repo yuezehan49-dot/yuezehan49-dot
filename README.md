@@ -23,15 +23,13 @@
 
 <br>
 
-**02 ｜ [余烬宿舍 · Ember Dorm](https://github.com/yuezehan49-dot/ember-dorm)**
+**02 ｜ [余烬宿舍 · Ember Dorm](https://github.com/yuezehan49-dot/ember-dorm)** · [在线试玩](https://yuezehan49-dot.github.io/ember-dorm/)
 <sub>`yuezehan49-dot/ember-dorm`</sub>
 
 - **问题**：末日生存题材容易变成照着任务清单推进的流程，缺少自由探索的空间。
 - **产品判断**：做一款原创像素风校园末日生存游戏，让玩家自由选择日常行动、探索、与幸存者来往或对抗感染者。
 - **成果**：设计了角色、武器、回合战斗、闪避、尸群追击、室内探索与饱食度系统，并配合自动化规则测试验证。
-  <!-- 开启 GitHub Pages 后，把下面这句替换为在线试玩链接：https://yuezehan49-dot.github.io/ember-dorm/ -->
-  开启 GitHub Pages 后可直接在线试玩。
-
+  
 <br>
 
 **03 ｜ [互欧巴 · huouba](https://github.com/shangjing123/huouba)** · [在线试玩](https://shangjing123.github.io/huouba/)
