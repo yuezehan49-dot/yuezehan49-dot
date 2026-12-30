@@ -29,6 +29,9 @@ Three.js 双幕生存游戏：探索末日环境，体验“第七夜的回声�
 **05 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
 把任务变更与消息原文放在一起，逐项核对确认后再更新任务表；支持 CSV / JSON 导入导出。
 
+**06 | [潮汐夜市 · Tidal Night Market](https://github.com/yuezehan49-dot/tidal-night-market)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/tidal-night-market/)**<br>
+白天下海捕鱼，黄昏开摊做饭。在五章像素冒险中追查海湾污染的源头，迎战锈潮号。三种结局都能继续经营。
+
 
 ---
 
