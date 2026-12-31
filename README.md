@@ -14,22 +14,25 @@
 
 ### 精选作品
 
-**01 | [Frame 商品图 Agent](https://github.com/yuezehan49-dot/frame-product-studio)**<br>
+**01 | [Arcove 弧岛 1.0](https://github.com/yuezehan49-dot/arcove)** · **[下载 Mac 版 ↗](https://github.com/yuezehan49-dot/arcove/releases/tag/v1.0.0)**<br>
+AI 游戏创作工作室。用一句话描述玩法，生成可试玩的 Web 或 3D 游戏，再通过对话调整关卡和规则。Mac 版内置 Godot 4.6。
+
+**02 | [Frame 商品图 Agent](https://github.com/yuezehan49-dot/frame-product-studio)**<br>
 独立完成产品设计与落地：串联上传、压缩、参数选择与出图；前端压缩至 3 MB 以内，并提供实时生成进度反馈。
 
-**02 | [余烬宿舍 · Ember Dorm](https://github.com/yuezehan49-dot/ember-dorm)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/ember-dorm/)**<br>
+**03 | [余烬宿舍 · Ember Dorm](https://github.com/yuezehan49-dot/ember-dorm)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/ember-dorm/)**<br>
 原创像素风校园末日生存游戏：设计角色、武器、回合战斗、探索与饱食度系统，并配合自动化规则测试。
 
-**03 | [冷锋 1402 · Cold Front](https://github.com/yuezehan49-dot/cold-front-1402)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/cold-front-1402/)**<br>
+**04 | [冷锋 1402 · Cold Front](https://github.com/yuezehan49-dot/cold-front-1402)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/cold-front-1402/)**<br>
 Three.js 双幕生存游戏：探索末日环境，体验“第七夜的回声”与“北岸来信”；支持单文件离线试玩。
 
-**04 | [卧底派对 · Undercover Party](https://github.com/yuezehan49-dot/undercover-party)**<br>
+**05 | [卧底派对 · Undercover Party](https://github.com/yuezehan49-dot/undercover-party)**<br>
 单人也能开桌的网页“谁是卧底”：AI 主持与陪玩，通过发言、投票和侦探复盘展开游戏。
 
-**05 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
+**06 | [青禾协作 · Qinghe Review](https://github.com/yuezehan49-dot/qinghe-review)** · **[体验示例 ↗](https://yuezehan49-dot.github.io/qinghe-review/)**<br>
 把任务变更与消息原文放在一起，逐项核对确认后再更新任务表；支持 CSV / JSON 导入导出。
 
-**06 | [潮汐夜市 · Tidal Night Market](https://github.com/yuezehan49-dot/tidal-night-market)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/tidal-night-market/)**<br>
+**07 | [潮汐夜市 · Tidal Night Market](https://github.com/yuezehan49-dot/tidal-night-market)** · **[在线试玩 ↗](https://yuezehan49-dot.github.io/tidal-night-market/)**<br>
 白天下海捕鱼，黄昏开摊做饭。在五章像素冒险中追查海湾污染的源头，迎战锈潮号。三种结局都能继续经营。
 
 
